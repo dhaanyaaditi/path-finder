@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6">
+  <!-- Tiny synthetic road network — IIT Delhi area approximation -->
+  <node id="1" lat="28.5450" lon="77.1926"/>
+  <node id="2" lat="28.5460" lon="77.1930"/>
+  <node id="3" lat="28.5470" lon="77.1940"/>
+  <node id="4" lat="28.5480" lon="77.1950"/>
+  <node id="5" lat="28.5455" lon="77.1960"/>
+  <node id="6" lat="28.5465" lon="77.1970"/>
+  <node id="7" lat="28.5475" lon="77.1980"/>
+  <node id="8" lat="28.5485" lon="77.1990"/>
+  <node id="9" lat="28.5450" lon="77.1960"/>
+  <node id="10" lat="28.5490" lon="77.1926"/>
+
+  <way id="101">
+    <nd ref="1"/>
+    <nd ref="2"/>
+    <nd ref="3"/>
+    <nd ref="4"/>
+    <tag k="highway" v="primary"/>
+    <tag k="name" v="Main Street"/>
+  </way>
+
+  <way id="102">
+    <nd ref="4"/>
+    <nd ref="5"/>
+    <nd ref="6"/>
+    <tag k="highway" v="secondary"/>
+  </way>
+
+  <way id="103">
+    <nd ref="6"/>
+    <nd ref="7"/>
+    <nd ref="8"/>
+    <tag k="highway" v="residential"/>
+  </way>
+
+  <way id="104">
+    <nd ref="1"/>
+    <nd ref="9"/>
+    <nd ref="6"/>
+    <tag k="highway" v="tertiary"/>
+  </way>
+
+  <way id="105">
+    <nd ref="2"/>
+    <nd ref="10"/>
+    <nd ref="8"/>
+    <tag k="highway" v="primary"/>
+  </way>
+</osm>
